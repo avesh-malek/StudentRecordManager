@@ -59,6 +59,10 @@ export const getStudents = asyncHandler(async (req, res) => {
   const totalStudents = await Student.countDocuments(filter);
 
   const students = await Student.find(filter)
+    .collation({
+      locale: "en",
+      strength: 2,
+    })
     .sort(sort)
     .skip(skip)
     .limit(pageLimit);
