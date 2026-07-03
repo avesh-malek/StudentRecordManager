@@ -14,7 +14,12 @@ const SearchBar = ({ value, onChange, onClear }) => {
           helperText="Search is sent to the backend and debounced."
         />
       </div>
-      <Button variant="secondary" onClick={onClear} disabled={!value} className="lg:min-w-28">
+      <Button
+        variant="secondary"
+        onClick={onClear}
+        disabled={!value}
+        className="w-full lg:min-w-28 lg:w-auto"
+      >
         Clear
       </Button>
     </div>

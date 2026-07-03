@@ -23,28 +23,28 @@ const StudentTable = ({ students, loading, onDelete }) => {
           <Loader label="Refreshing students..." compact />
         </div>
       ) : null}
-      <table className="min-w-[920px] w-full border-collapse">
+      <table className="min-w-[840px] w-full border-collapse sm:min-w-[920px]">
         <thead>
           <tr className="border-b border-slate-200 bg-slate-50 text-left">
-            <th className="px-4 py-3 text-xs font-semibold uppercase tracking-[0.16em] text-slate-500">
+            <th className="px-3 py-3 text-xs font-semibold uppercase tracking-[0.14em] text-slate-500 sm:px-4 sm:tracking-[0.16em]">
               Name
             </th>
-            <th className="px-4 py-3 text-xs font-semibold uppercase tracking-[0.16em] text-slate-500">
+            <th className="px-3 py-3 text-xs font-semibold uppercase tracking-[0.14em] text-slate-500 sm:px-4 sm:tracking-[0.16em]">
               Roll Number
             </th>
-            <th className="px-4 py-3 text-xs font-semibold uppercase tracking-[0.16em] text-slate-500">
+            <th className="px-3 py-3 text-xs font-semibold uppercase tracking-[0.14em] text-slate-500 sm:px-4 sm:tracking-[0.16em]">
               Course
             </th>
-            <th className="px-4 py-3 text-xs font-semibold uppercase tracking-[0.16em] text-slate-500">
+            <th className="px-3 py-3 text-xs font-semibold uppercase tracking-[0.14em] text-slate-500 sm:px-4 sm:tracking-[0.16em]">
               Age
             </th>
-            <th className="px-4 py-3 text-xs font-semibold uppercase tracking-[0.16em] text-slate-500">
+            <th className="px-3 py-3 text-xs font-semibold uppercase tracking-[0.14em] text-slate-500 sm:px-4 sm:tracking-[0.16em]">
               Standard
             </th>
-            <th className="px-4 py-3 text-xs font-semibold uppercase tracking-[0.16em] text-slate-500">
+            <th className="px-3 py-3 text-xs font-semibold uppercase tracking-[0.14em] text-slate-500 sm:px-4 sm:tracking-[0.16em]">
               Division
             </th>
-            <th className="px-4 py-3 text-right text-xs font-semibold uppercase tracking-[0.16em] text-slate-500">
+            <th className="px-3 py-3 text-right text-xs font-semibold uppercase tracking-[0.14em] text-slate-500 sm:px-4 sm:tracking-[0.16em]">
               Action
             </th>
           </tr>

@@ -184,31 +184,31 @@ const Home = () => {
   };
 
   return (
-    <Container className="py-8">
-      <div className="mb-8 grid gap-4 xl:grid-cols-[1.2fr_0.8fr] xl:items-end">
+    <Container className="py-5 sm:py-6 lg:py-8">
+      <div className="mb-6 grid gap-4 sm:gap-5 xl:grid-cols-[1.2fr_0.8fr] xl:items-end">
         <div>
-          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-blue-600">
+          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-blue-600 sm:text-sm sm:tracking-[0.2em]">
             Student Management
           </p>
-          <h1 className="mt-2 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
+          <h1 className="mt-2 text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl lg:text-4xl">
             Manage student records with a clean, backend-driven workflow
           </h1>
-          <p className="mt-3 max-w-2xl text-sm leading-6 text-slate-600">
+          <p className="mt-3 max-w-2xl text-sm leading-6 text-slate-600 sm:text-base">
             Search, filter, sort, create, and delete students directly against the existing API. The
             table always reflects the backend response, including pagination and validation messages.
           </p>
         </div>
 
-        <div className="grid gap-3 sm:grid-cols-3">
-          <div className="rounded-2xl border border-slate-200 bg-white px-4 py-3 shadow-sm">
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
+          <div className="rounded-2xl border border-slate-200 bg-white px-4 py-3 shadow-sm sm:px-5 sm:py-4">
             <p className="text-xs font-semibold uppercase tracking-[0.18em] text-slate-500">Total</p>
-            <p className="mt-2 text-2xl font-bold text-slate-900">{totalStudents}</p>
+            <p className="mt-2 text-xl font-bold text-slate-900 sm:text-2xl">{totalStudents}</p>
           </div>
-          <div className="rounded-2xl border border-slate-200 bg-white px-4 py-3 shadow-sm">
+          <div className="rounded-2xl border border-slate-200 bg-white px-4 py-3 shadow-sm sm:px-5 sm:py-4">
             <p className="text-xs font-semibold uppercase tracking-[0.18em] text-slate-500">Current Page</p>
-            <p className="mt-2 text-2xl font-bold text-slate-900">{currentPage}</p>
+            <p className="mt-2 text-xl font-bold text-slate-900 sm:text-2xl">{currentPage}</p>
           </div>
-          <div className="rounded-2xl border border-slate-200 bg-white px-4 py-3 shadow-sm">
+          <div className="rounded-2xl border border-slate-200 bg-white px-4 py-3 shadow-sm sm:px-5 sm:py-4">
             <p className="text-xs font-semibold uppercase tracking-[0.18em] text-slate-500">Table Size</p>
             <div className="mt-2 flex items-center gap-2">
               <select
@@ -227,9 +227,9 @@ const Home = () => {
         </div>
       </div>
 
-      {error ? <div className="mb-6"><ErrorMessage messages={error} /></div> : null}
+      {error ? <div className="mb-5 sm:mb-6"><ErrorMessage messages={error} /></div> : null}
 
-      <div className="grid gap-6 xl:grid-cols-[360px_minmax(0,1fr)]">
+      <div className="grid gap-4 sm:gap-5 xl:grid-cols-[360px_minmax(0,1fr)]">
         <div className="self-start">
           <StudentForm
             formData={formData}
@@ -243,8 +243,8 @@ const Home = () => {
         </div>
 
         <div className="rounded-2xl border border-slate-200 bg-white shadow-sm">
-          <div className="border-b border-slate-200 px-6 py-5">
-            <div className="flex flex-col gap-6">
+          <div className="border-b border-slate-200 px-4 py-4 sm:px-6 sm:py-5">
+            <div className="flex flex-col gap-4 sm:gap-5">
               <SearchBar
                 value={searchInput}
                 onChange={handleSearchChange}
@@ -255,7 +255,7 @@ const Home = () => {
                 }}
               />
 
-              <div className="grid gap-4 xl:grid-cols-2">
+              <div className="grid gap-4 md:grid-cols-2">
                 <FilterBar value={course} onChange={handleCourseChange} />
                 <SortControls
                   sortBy={sortBy}

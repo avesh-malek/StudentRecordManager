@@ -8,7 +8,7 @@ const ErrorMessage = ({ title = "Something went wrong", messages = [] }) => {
   return (
     <div
       role="alert"
-      className="rounded-2xl border border-red-200 bg-red-50 px-4 py-3 text-red-800 shadow-sm"
+      className="rounded-2xl border border-red-200 bg-red-50 px-4 py-3 text-red-800 shadow-sm sm:px-5"
     >
       <p className="text-sm font-semibold">{title}</p>
       <ul className="mt-2 list-disc space-y-1 pl-5 text-sm">
