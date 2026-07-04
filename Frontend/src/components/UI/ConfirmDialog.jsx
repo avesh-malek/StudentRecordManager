@@ -32,9 +32,9 @@ const ConfirmDialog = ({
   }
 
   return (
-    <div className="fixed inset-0 z-50 flex items-end justify-center bg-slate-950/50 px-3 py-3 sm:items-center sm:px-4 sm:py-4">
-      <div className="w-full max-w-[calc(100vw-1.5rem)] rounded-t-2xl border border-slate-200 bg-white p-4 shadow-2xl max-h-[calc(100vh-1.5rem)] overflow-y-auto sm:max-w-md sm:rounded-2xl sm:p-6">
-        <h3 className="text-base font-semibold text-slate-900 sm:text-lg">{title}</h3>
+    <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/50 px-4">
+      <div className="w-full max-w-md rounded-2xl border border-slate-200 bg-white p-6 shadow-2xl">
+        <h3 className="text-lg font-semibold text-slate-900">{title}</h3>
         <p className="mt-2 text-sm leading-6 text-slate-600">{description}</p>
 
         <div className="mt-6 flex flex-col-reverse gap-3 sm:flex-row sm:justify-end">

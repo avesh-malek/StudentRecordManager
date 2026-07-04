@@ -12,14 +12,12 @@ const StudentForm = ({
 }) => {
   return (
     <div className="rounded-2xl border border-slate-200 bg-white shadow-sm">
-      <div className="border-b border-slate-200 px-4 py-4 sm:px-6 sm:py-4">
-        <h2 className="text-base font-semibold text-slate-900 sm:text-lg">Add Student</h2>
-        <p className="mt-1 text-sm text-slate-500">
-          Create a new student record with backend validation.
-        </p>
+      <div className="border-b border-slate-200 px-6 py-4">
+        <h2 className="text-lg font-semibold text-slate-900">Add Student</h2>
+        <p className="mt-1 text-sm text-slate-500">Create a new student record with backend validation.</p>
       </div>
 
-      <form onSubmit={onSubmit} className="space-y-4 px-4 py-4 sm:px-6 sm:py-5">
+      <form onSubmit={onSubmit} className="space-y-4 px-6 py-5">
         {serverErrors.length > 0 ? (
           <div className="rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-800">
             <p className="font-semibold">Validation failed</p>
@@ -31,7 +29,7 @@ const StudentForm = ({
           </div>
         ) : null}
 
-        <div className="grid gap-4 sm:grid-cols-2">
+        <div className="grid gap-4 md:grid-cols-2">
           <Input
             id="student-name"
             label="Name"
@@ -88,12 +86,7 @@ const StudentForm = ({
           <Button type="submit" loading={loading} className="w-full sm:w-auto">
             Save Student
           </Button>
-          <Button
-            variant="secondary"
-            onClick={onReset}
-            disabled={loading}
-            className="w-full sm:w-auto"
-          >
+          <Button variant="secondary" onClick={onReset} disabled={loading} className="w-full sm:w-auto">
             Reset
           </Button>
         </div>

@@ -17,41 +17,45 @@ const StudentTable = ({ students, loading, onDelete }) => {
   }
 
   return (
-    <div className="relative overflow-x-auto">
+<div className="relative w-full overflow-x-auto">
       {loading ? (
         <div className="absolute inset-x-0 top-0 z-10 flex justify-center bg-white/70 py-4">
           <Loader label="Refreshing students..." compact />
         </div>
       ) : null}
-      <table className="min-w-[840px] w-full border-collapse sm:min-w-[920px]">
+      <table className="w-full min-w-max border-collapse">
         <thead>
           <tr className="border-b border-slate-200 bg-slate-50 text-left">
-            <th className="px-3 py-3 text-xs font-semibold uppercase tracking-[0.14em] text-slate-500 sm:px-4 sm:tracking-[0.16em]">
+            <th className="px-4 py-3 text-xs font-semibold uppercase tracking-[0.16em] text-slate-500">
               Name
             </th>
-            <th className="px-3 py-3 text-xs font-semibold uppercase tracking-[0.14em] text-slate-500 sm:px-4 sm:tracking-[0.16em]">
+            <th className="px-4 py-3 text-xs font-semibold uppercase tracking-[0.16em] text-slate-500">
               Roll Number
             </th>
-            <th className="px-3 py-3 text-xs font-semibold uppercase tracking-[0.14em] text-slate-500 sm:px-4 sm:tracking-[0.16em]">
+            <th className="px-4 py-3 text-xs font-semibold uppercase tracking-[0.16em] text-slate-500">
               Course
             </th>
-            <th className="px-3 py-3 text-xs font-semibold uppercase tracking-[0.14em] text-slate-500 sm:px-4 sm:tracking-[0.16em]">
+            <th className="px-4 py-3 text-xs font-semibold uppercase tracking-[0.16em] text-slate-500">
               Age
             </th>
-            <th className="px-3 py-3 text-xs font-semibold uppercase tracking-[0.14em] text-slate-500 sm:px-4 sm:tracking-[0.16em]">
+            <th className="px-4 py-3 text-xs font-semibold uppercase tracking-[0.16em] text-slate-500">
               Standard
             </th>
-            <th className="px-3 py-3 text-xs font-semibold uppercase tracking-[0.14em] text-slate-500 sm:px-4 sm:tracking-[0.16em]">
+            <th className="px-4 py-3 text-xs font-semibold uppercase tracking-[0.16em] text-slate-500">
               Division
             </th>
-            <th className="px-3 py-3 text-right text-xs font-semibold uppercase tracking-[0.14em] text-slate-500 sm:px-4 sm:tracking-[0.16em]">
+            <th className="px-4 py-3 text-right text-xs font-semibold uppercase tracking-[0.16em] text-slate-500">
               Action
             </th>
           </tr>
         </thead>
         <tbody className="bg-white">
           {students.map((student) => (
-            <StudentRow key={student._id} student={student} onDelete={onDelete} />
+            <StudentRow
+              key={student._id}
+              student={student}
+              onDelete={onDelete}
+            />
           ))}
         </tbody>
       </table>
